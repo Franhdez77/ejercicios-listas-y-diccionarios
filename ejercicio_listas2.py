@@ -1,0 +1,10 @@
+numbers = [4, 2, 7, 2, 9, 1, 2]
+numbers.sort()
+numbers.reverse()
+numbers.count(2)
+numbers.index(7)
+count2=numbers.count(2)
+position7=numbers.index(7)
+print(numbers)
+print ("2 appears",count2,"times")
+print ("7 is in",position7,"position")
